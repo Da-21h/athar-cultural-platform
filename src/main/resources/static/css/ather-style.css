@@ -1,0 +1,45 @@
+:root {
+    --athar-bg: #f8f4ec;
+    --athar-brown: #4a3525;
+    --athar-terracotta: #9b5d34;
+    --athar-gold: #c89b3c;
+}
+
+body {
+    background-color: var(--athar-bg);
+    color: #2d241e;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar-athar {
+    background-color: var(--athar-brown);
+}
+
+.btn-athar {
+    background-color: var(--athar-terracotta);
+    color: #fff;
+    border: none;
+}
+
+.btn-athar:hover {
+    background-color: #7e4825;
+    color: #fff;
+}
+
+.hero-athar {
+    background: linear-gradient(135deg, #4a3525 0%, #8c5230 100%);
+    color: #fff;
+    border-radius: 16px;
+}
+
+.card-athar {
+    border: 1px solid #e6dccb;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(74, 53, 37, 0.06);
+}
+
+.stamp-badge {
+    border: 2px dashed var(--athar-gold);
+    background-color: #fffdf7;
+    border-radius: 14px;
+}

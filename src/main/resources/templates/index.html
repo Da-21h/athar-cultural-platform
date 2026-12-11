@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>ATHAR - Historic Jeddah Cultural Platform</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link th:href="@{/css/athar-style.css}" rel="stylesheet">
+</head>
+<body>
+<div th:replace="~{fragments/navbar :: navbar}"></div>
+
+<div class="container">
+    <div class="hero-athar p-5 mb-5 text-center shadow">
+        <h1 class="display-5 fw-bold">Discover Historic Jeddah (Al-Balad)</h1>
+        <p class="lead mt-3">Plan personalized cultural journeys based on your interests and available time, read heritage stories, and collect digital cultural stamps.</p>
+        <div class="mt-4 d-flex justify-content-center gap-3">
+            <a th:href="@{/destinations}" class="btn btn-warning btn-lg fw-semibold">Explore Destinations</a>
+            <a th:href="@{/journey/plan}" class="btn btn-outline-light btn-lg">Plan My Journey</a>
+        </div>
+    </div>
+
+    <div class="row g-4 text-center mb-5">
+        <div class="col-md-4">
+            <div class="card card-athar p-4 h-100">
+                <i class="bi bi-building fs-1 text-warning mb-2"></i>
+                <h5>Cultural Exploration</h5>
+                <p class="text-muted mb-0">Browse heritage sites, traditional Hijazi architecture, and local food spots in Al-Balad.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card card-athar p-4 h-100">
+                <i class="bi bi-clock-history fs-1 text-warning mb-2"></i>
+                <h5>Personalized Journeys</h5>
+                <p class="text-muted mb-0">Get smart route recommendations tailored to your interests and available trip time.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card card-athar p-4 h-100">
+                <i class="bi bi-award fs-1 text-warning mb-2"></i>
+                <h5>Digital Cultural Passport</h5>
+                <p class="text-muted mb-0">Track your visits, monitor progress, and earn cultural stamps for each visited landmark.</p>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

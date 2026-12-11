@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<div th:fragment="navbar">
+    <style>
+        body {
+            background-color: #f7f2e8 !important;
+            color: #2d2118;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .navbar-athar {
+            background: linear-gradient(90deg, #3e2723 0%, #6d4c41 100%) !important;
+        }
+        .btn-athar {
+            background-color: #9b5d34 !important;
+            color: #ffffff !important;
+            border: none !important;
+            border-radius: 8px;
+            padding: 8px 16px;
+            font-weight: 600;
+            transition: 0.2s;
+        }
+        .btn-athar:hover {
+            background-color: #7a4523 !important;
+            color: #ffffff !important;
+        }
+        .hero-athar {
+            background: linear-gradient(135deg, #4a3525 0%, #9b5d34 100%) !important;
+            color: #ffffff !important;
+            border-radius: 18px;
+        }
+        .card-athar {
+            background-color: #ffffff;
+            border: 1px solid #e5d8c3 !important;
+            border-radius: 14px !important;
+            box-shadow: 0 4px 14px rgba(74, 53, 37, 0.08);
+        }
+        .stamp-badge {
+            border: 2px dashed #c89b3c !important;
+            background-color: #fffdf7 !important;
+            border-radius: 14px;
+        }
+    </style>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-athar mb-4 shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-warning" th:href="@{/}">
+                <i class="bi bi-compass me-1"></i> ATHAR | أثر
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#atharNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="atharNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link text-white" th:href="@{/destinations}">Explore Al-Balad</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" th:href="@{/journey/plan}">Plan Journey</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" th:href="@{/my-journeys}">My Journeys</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" th:href="@{/passport}">Cultural Passport</a></li>
+                    <li class="nav-item" th:if="${isAdmin}"><a class="nav-link text-warning fw-bold" th:href="@{/admin/dashboard}">Admin Dashboard</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-2">
+                    <span class="text-warning small me-2" th:if="${isLoggedIn}" th:text="${currentUserEmail}"></span>
+                    <a class="btn btn-outline-light btn-sm" th:if="${!isLoggedIn}" th:href="@{/login}">Login</a>
+                    <a class="btn btn-warning btn-sm fw-semibold" th:if="${!isLoggedIn}" th:href="@{/register}">Register</a>
+                    <form th:if="${isLoggedIn}" th:action="@{/logout}" method="post" class="d-inline">
+                        <button type="submit" class="btn btn-outline-light btn-sm">Logout</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </nav>
+</div>
+</body>
+</html>
